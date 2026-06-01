@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-05-27 17:30:59.356",
+  "meeting_id": "0_0",
+  "args": {
+    "host": "127.0.0.1",
+    "port": 10095,
+    "chunk_size": [
+      5,
+      10,
+      5
+    ],
+    "encoder_chunk_look_back": 4,
+    "decoder_chunk_look_back": 1,
+    "chunk_interval": 10,
+    "hotword": "",
+    "audio_in": "/root/autodl-tmp/test_stream.scp",
+    "audio_fs": 16000,
+    "send_without_sleep": false,
+    "thread_num": 1,
+    "words_max_print": 10000,
+    "output_dir": "/root/autodl-tmp/funasr_stream_results",
+    "ssl": 0,
+    "use_itn": 1,
+    "mode": "2pass",
+    "log_dir": "/root/autodl-tmp/funasr_stream_logs",
+    "log_flush_every": 1
+  }
+}

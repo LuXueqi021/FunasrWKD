@@ -1,0 +1,4 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting vllm
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/73/6d/9b78990c9fabc70c7731de6af246a420156dc019f66b48da7c86f509c132/vllm-0.21.0-1-cp38-abi3-manylinux_2_24_x86_64.whl (248.2 MB)
+     ━━━━━━━━━━━━━╸                           84.0/248.2 MB 663.2 kB/s eta 0:04:08
